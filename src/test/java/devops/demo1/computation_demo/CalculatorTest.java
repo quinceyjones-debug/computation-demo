@@ -89,4 +89,13 @@ public class CalculatorTest {
         });
         assertEquals("Cannot divide by zero", exception.getMessage());
     }
+    
+    @Test
+    @DisplayName("divide_twoNumbers()")
+    void divide_twoNumbers() {
+        int result = calculator.divide(10, 2);
+        assertEquals(5, result);
+    }
+}
+
 }
